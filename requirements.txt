@@ -1,0 +1,10 @@
+ipykernel
+numpy==2.2.6
+pandas
+matplotlib
+seaborn
+flask
+memory_profiler
+streamlit
+scikit-learn==1.4.2
+joblib
